@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Umut Durukan | Kontrol ve Otomasyon</title>
+  <style>
+    :root {
+      --bg: #0b1220;
+      --card: #121a2b;
+      --text: #e6edf7;
+      --muted: #9fb0cc;
+      --accent: #3aa6ff;
+      --accent-2: #61d7b6;
+      --border: #22304a;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #09101d, #101b30);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    .container {
+      width: min(1000px, 92%);
+      margin: 0 auto;
+    }
+
+    header {
+      padding: 64px 0 40px;
+      border-bottom: 1px solid var(--border);
+      background: radial-gradient(circle at top right, #1b2f53 0%, transparent 55%);
+    }
+
+    .hero {
+      display: grid;
+      gap: 16px;
+    }
+
+    h1 {
+      font-size: clamp(2rem, 4vw, 3rem);
+      letter-spacing: 0.5px;
+    }
+
+    .subtitle {
+      color: var(--muted);
+      font-size: 1.05rem;
+      max-width: 720px;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 8px 14px;
+      border-radius: 999px;
+      background: rgba(58, 166, 255, 0.15);
+      border: 1px solid rgba(58, 166, 255, 0.35);
+      color: #bfe2ff;
+      width: fit-content;
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+
+    main {
+      padding: 36px 0 60px;
+      display: grid;
+      gap: 20px;
+    }
+
+    section {
+      background: rgba(18, 26, 43, 0.9);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 24px;
+      box-shadow: 0 8px 28px rgba(0, 0, 0, 0.18);
+    }
+
+    h2 {
+      margin-bottom: 14px;
+      color: #d2e7ff;
+      font-size: 1.3rem;
+    }
+
+    p {
+      color: #dce7f8;
+    }
+
+    .grid {
+      display: grid;
+      gap: 16px;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    }
+
+    .item {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px;
+      background: #0f1728;
+    }
+
+    .item h3 {
+      font-size: 1rem;
+      margin-bottom: 6px;
+      color: #c6f4e7;
+    }
+
+    ul {
+      padding-left: 18px;
+      color: #dce7f8;
+      display: grid;
+      gap: 8px;
+    }
+
+    .goal {
+      border-left: 4px solid var(--accent-2);
+      padding-left: 14px;
+      color: #d6fff2;
+      font-weight: 500;
+    }
+
+    footer {
+      margin-top: 8px;
+      text-align: center;
+      color: var(--muted);
+      padding: 22px 0 36px;
+      font-size: 0.92rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container hero">
+      <span class="badge">Kontrol & Otomasyon Teknolojisi</span>
+      <h1>Umut Durukan</h1>
+      <p class="subtitle">
+        20 yaşında, Kırıkkale Üniversitesi 2. sınıf öğrencisi. Gömülü sistemler, sensör entegrasyonu,
+        lojik kontrol ve saha odaklı otomasyon çözümleri üzerine çalışır.
+      </p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section>
+      <h2>Eğitim ve Altyapı</h2>
+      <div class="grid">
+        <div class="item">
+          <h3>Üniversite</h3>
+          <p>Kırıkkale Üniversitesi</p>
+          <p>Kontrol ve Otomasyon Teknolojisi</p>
+          <p>2. Sınıf Öğrencisi</p>
+        </div>
+        <div class="item">
+          <h3>Lise Geçmişi</h3>
+          <p>Kumanda Kontrol Otomasyon bölümü mezunu.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Teknik Yetkinlikler ve Deneyim</h2>
+      <ul>
+        <li><strong>Gömülü Sistemler:</strong> Arduino platformu üzerinde uzmanlaşma.</li>
+        <li><strong>Endüstriyel Elektrik:</strong> Elektrik tesisatı, priz tamiri ve temel devre kurulumu saha tecrübesi.</li>
+        <li><strong>Uzmanlık:</strong> Sensör entegrasyonu, lojik kontrol ve sistem otomasyonu.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Tamamlanan Projeler</h2>
+      <div class="grid">
+        <article class="item">
+          <h3>Akıllı Güvenlik Sistemi</h3>
+          <p>Gaz sensörü ile ortamda olası kaçakları algılayıp anlık uyarı veren güvenlik sistemi.</p>
+        </article>
+        <article class="item">
+          <h3>Hassas Mesafe Ölçüm Ünitesi</h3>
+          <p>Ultrasonik sensör kullanarak nesne algılama ve mesafe hesaplama yapan uygulama.</p>
+        </article>
+        <article class="item">
+          <h3>Trafik Akış Simülasyonu</h3>
+          <p>LED tabanlı gerçek zamanlı trafik lambası kontrol algoritması ile geliştirilen simülasyon.</p>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <h2>Gelecek Hedefi</h2>
+      <p class="goal">
+        Endüstriyel otomasyon (PLC, SCADA) alanında derinleşerek teorik üniversite eğitimini
+        sahadaki pratik tecrübeyle birleştirip profesyonel çözümler üretmek.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    Umut Durukan • Kontrol ve Otomasyon Odaklı Portfolyo Sayfası
+  </footer>
+</body>
+</html>
